@@ -1,0 +1,15 @@
+# Atividade Introdutória de React: Minha Lista de Tarefas
+
+Esta é a minha atividade introdutória usando React e Vite. Neste projeto, construí uma aplicação simples de "Lista de Tarefas" onde é possível adicionar novas tarefas e também remover as antigas. Todo o projeto foi baseado nos conceitos fundamentais da biblioteca para entender o seu funcionamento inicial.
+
+O React, segundo o material de apoio, é uma biblioteca focada na criação de interfaces de usuário. A sua principal característica é o uso de componentes, que funcionam como pequenos blocos de montar independentes. Tudo na interface do React é um componente reutilizável, o que nos ajuda a manter a aplicação muito mais organizada, separando cada pedaço da tela de forma lógica e simples.
+
+Para construir esses componentes, utilizamos uma sintaxe chamada JSX. O JSX é basicamente uma mistura de código visual parecido com HTML junto com a linguagem JavaScript. A sua grande vantagem em relação ao HTML comum é a possibilidade de escrever código dinâmico de forma fácil, permitindo colocar variáveis, listas e lógicas de programação diretamente dentro da estrutura da página, deixando a interface interativa de forma natural. 
+
+Outro conceito essencial utilizado na nossa lista de tarefas é o estado da aplicação, controlado pelo recurso chamado useState. O estado serve para armazenar e lembrar dados importantes enquanto a pessoa usa a página. A grande mágica do React acontece com o estado, pois sempre que o valor dele é alterado por alguma ação do usuário, o próprio React se encarrega de atualizar a tela automaticamente para mostrar as mudanças, sem precisar recarregar a página.
+
+Para que todas as peças se comuniquem corretamente, utilizamos as propriedades, mais conhecidas como props. Elas permitem que diferentes partes do nosso código conversem entre si, passando informações de um elemento para o outro. Além disso, no gerenciamento das nossas tarefas, tivemos que lidar com a manipulação de arrays. O React prefere que não alteremos os dados originais diretamente. Por isso, sempre que adicionamos ou removemos uma tarefa da lista, o que fazemos por baixo dos panos é criar uma cópia da lista inteira, realizar as modificações nessa cópia e então substituir a lista antiga pela nova.
+
+No desenvolvimento da atividade, além de garantir que a base da lista funcionasse, cumpri alguns desafios propostos. Criei uma funcionalidade extra para remover tarefas específicas, onde o sistema filtra a lista e exclui exatamente o item que o usuário clicou. Também trabalhei bastante na estilização da interface, abandonando o visual padrão sem graça e criando um design moderno e centralizado em modo escuro usando CSS comum, para que a aplicação parecesse mais profissional.
+
+Para rodar e testar este projeto no seu computador, basta abrir o terminal dentro da pasta principal do código, certificar-se de instalar as ferramentas necessárias rodando o comando "npm install" e, em seguida, iniciar o servidor de desenvolvimento através do comando "npm run dev". Feito isso, um link será gerado no terminal para acessar a aplicação pelo seu navegador.
